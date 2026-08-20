@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "tracking_id": {
+      "type": "string",
+      "pattern": "^TRK-\\d{6}$",
+      "example": "TRK-582910"
+    },
+    "cliente": {
+      "type": "string",
+      "example": "Logística Express"
+    },
+    "prioridad": {
+      "type": "string",
+      "enum": ["Alta", "Media", "Baja"],
+      "example": "Alta"
+    },
+    "evento": {
+      "type": "string",
+      "example": "Paquete demorado en aduana"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "example": "2026-08-19T23:20:00.000Z"
+    }
+  },
+  "required": ["tracking_id", "cliente", "prioridad", "evento", "timestamp"]
+}

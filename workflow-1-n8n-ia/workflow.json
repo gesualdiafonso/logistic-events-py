@@ -1,0 +1,25 @@
+{
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "logistic-events",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "d3732775-1d57-4d0e-9c1b-f82d8e50ed1f",
+      "name": "Webhook",
+      "webhookId": "79b6a55b-1197-4001-acd9-69576cd807c1"
+    }
+  ],
+  "connections": {},
+  "pinData": {},
+  "meta": {
+    "instanceId": "fd70396e86f08fe8a56c2f7dbd82b40377668565a272dcfd8c08cd347832cb5c"
+  }
+}
